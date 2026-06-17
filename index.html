@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adinkra Green Sauce100% Organic & Natural</title>
+    <style>
+  
+        :root {
+            --primary-green: #2e7d32;
+            --light-green: #4caf50;
+            --dark-green: #1b5e20;
+            --accent-gold: #ffb300;
+            --bg-cream: #f9f9f6;
+            --text-dark: #2c3e2e;
+            --white: #ffffff;
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-cream);
+            color: var(--text-dark);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-green);
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--light-green);
+        }
+
+        .cart-icon-container {
+            position: relative;
+            cursor: pointer;
+            background: var(--primary-green);
+            color: white;
+            padding: 0.5rem 1.2rem;
+            border-radius: 20px;
+            font-weight: bold;
+            transition: var(--transition);
+        }
+
+        .cart-icon-container:hover {
+            background: var(--dark-green);
+            transform: translateY(-2px);
+        }
+
+        .cart-count {
+            background: var(--accent-gold);
+            color: var(--dark-green);
+            border-radius: 50%;
+            padding: 0.1rem 0.4rem;
+            font-size: 0.8rem;
+            margin-left: 5px;
+        }
+
+       
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 120px 2rem 60px 2rem;
+            background: radial-gradient(circle at 80% 20%, #e8f5e9 0%, var(--bg-cream) 100%);
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            color: var(--dark-green);
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            color: #556b58;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #e8f5e9;
+            color: var(--primary-green);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            border: 1px solid var(--light-green);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-green);
+            color: var(--white);
+            padding: 1rem 2.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: var(--dark-green);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(46, 125, 50, 0.4);
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .flyer-hero-img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 24px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            transition: var(--transition);
+        }
+
+        .flyer-hero-img:hover {
+            transform: scale(1.02) rotate(1deg);
+        }
+
+        /* --- INGREDIENTS SECTION --- */
+        .ingredients-section {
+            padding: 100px 2rem;
+            background-color: var(--white);
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--dark-green);
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--accent-gold);
+            margin: 10px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        .ingredients-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2rem;
+        }
+
+        .ingredient-card {
+            background: var(--bg-cream);
+            padding: 2rem 1.5rem;
+            border-radius: 15px;
+            transition: var(--transition);
+            border: 1px solid #e8f5e9;
+        }
+
+        .ingredient-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            background-color: #e8f5e9;
+        }
+
+        .ingredient-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .ingredient-card h4 {
+            color: var(--dark-green);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+     
+        .shop-section {
+            padding: 100px 2rem;
+            background-color: var(--bg-cream);
+        }
+
+        .shop-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.04);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+            border: 1px solid rgba(0,0,0,0.02);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 45px rgba(46, 125, 50, 0.12);
+        }
+
+        .product-gallery {
+            background: #e8f5e9;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            height: 260px;
+            overflow: hidden;
+        }
+
+        .product-gallery img {
+            max-height: 100%;
+            object-fit: contain;
+            border-radius: 12px;
+            transition: var(--transition);
+        }
+
+        .variant-tag {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: var(--dark-green);
+            color: var(--white);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .variant-tag.meat {
+            background: #b71c1c;
+        }
+
+        .product-details {
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .product-details h3 {
+            color: var(--dark-green);
+            font-size: 1.3rem;
+            margin: 0.5rem 0;
+        }
+
+        .product-details p {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.4;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .price {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-green);
+            margin-bottom: 1rem;
+        }
+
+        
+        .cart-panel {
+            position: fixed;
+            top: 0;
+            right: -400px;
+            width: 400px;
+            height: 100vh;
+            background: var(--white);
+            box-shadow: -10px 0 30px rgba(0,0,0,0.1);
+            z-index: 2000;
+            transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-panel.open {
+            right: 0;
+        }
+
+        .cart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--bg-cream);
+            padding-bottom: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .close-cart {
+            font-size: 2rem;
+            cursor: pointer;
+            color: var(--text-dark);
+        }
+
+        .cart-items {
+            flex-grow: 1;
+            overflow-y: auto;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--bg-cream);
+        }
+
+        .cart-total {
+            border-top: 2px solid var(--bg-cream);
+            padding-top: 1rem;
+            margin-top: 1rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+        }
+
+   
+        footer {
+            background-color: var(--dark-green);
+            color: var(--white);
+            text-align: center;
+            padding: 3rem 2rem;
+            font-size: 0.9rem;
+        }
+
+        
+        @media (max-width: 768px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .hero-text {
+                text-align: center;
+            }
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+            .nav-links {
+                display: none;
+            }
+            .cart-panel {
+                width: 100%;
+                right: -100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">🌿ADINKRA</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#ingredients">Ingredients</a></li>
+                <li><a href="#shop">Shop Varieties</a></li>
+            </ul>
+            <div class="cart-icon-container" onclick="toggleCart()">
+                Cart 🛒 <span class="cart-count" id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-text">
+                <span class="badge">🍃 100% Organic Certified</span>
+                <h1>Freshness Packed in Easy Grab-and-Go Sachets</h1>
+                <p>Elevate your everyday meals instantly. Adinkra Green Sauce is beautifully prepared from local green bell peppers, native ginger, garlic, and structural vegetable oils with no msg added......now served in ultra convenient tear sachets</p>
+                <a href="#shop" class="btn">Pick Your Variety</a>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="images/Guy pepper packet copy.jpg.jpeg" alt="Adinkra Green Sauce Premium Flyer" class="flyer-hero-img">
+            </div>
+        </div>
+    </section>
+
+    <section class="ingredients-section" id="ingredients">
+        <h2 class="section-title">What's Inside?</h2>
+        <div class="ingredients-grid">
+            <div class="ingredient-card">
+                <div class="ingredient-icon">🫑</div>
+                <h4>Green Bell Pepper</h4>
+                <p>Gives the iconic punchy flavor and vibrant color base.</p>
+            </div>
+            <div class="ingredient-card">
+                <div class="ingredient-icon">🌿</div>
+                <h4>Natural Herbs</h4>
+                <p>Hand-picked traditional spices for a unique aromatic aroma.</p>
+            </div>
+            <div class="ingredient-card">
+                <div class="ingredient-icon">🧄</div>
+                <h4>Garlic & Ginger</h4>
+                <p>Provides a spicy, immune-boosting zest to every single bite.</p>
+            </div>
+            <div class="ingredient-card">
+                <div class="ingredient-icon">🌱</div>
+                <h4>Vegetable Oil</h4>
+                <p>100% pure organic extraction to safely preserve natural taste.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+        <h2 class="section-title" style="text-align: center;">Choose Your Adinkra Sachet</h2>
+        
+        <div class="shop-container">
+            <div class="product-card">
+                <div class="product-gallery">
+                    <span class="variant-tag meat">🌶️ Spicy + Meat</span>
+                    <img src="images//WhatsApp Image 2026-06-17 at 15.49.17.jpeg" alt="Spicy with Cow Meat">
+                </div>
+                <div class="product-details">
+                    <span style="color: var(--light-green); font-weight: bold; text-transform: uppercase; font-size: 0.8rem;">Single Sachet Pack</span>
+                    <h3>Spicy (With Cow Meat)</h3>
+                    <p>Infused with real, slow-cooked savory cow meat chunks and a fiery pepper profile to kick up your rice or kenkey dishes.</p>
+                    <div class="price">GH₵ 15.00</div>
+                    <button class="btn" onclick="addToCart('Spicy (With Cow Meat) Sachet', 15.00)">Add To Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-gallery">
+                    <span class="variant-tag">🌶️ Spicy</span>
+                    <img src="images/WhatsApp Image 2026-06-17 at 15.49.16.jpeg" alt="Spicy No Meat">
+                </div>
+                <div class="product-details">
+                    <span style="color: var(--light-green); font-weight: bold; text-transform: uppercase; font-size: 0.8rem;">Single Sachet Pack</span>
+                    <h3>Spicy (No Meat)</h3>
+                    <p>Pure veggie goodness. Classic premium green hot sauce formula with a heavy habanero punch. Completely vegan-friendly.</p>
+                    <div class="price">GH₵ 10.00</div>
+                    <button class="btn" onclick="addToCart('Spicy (No Meat) Sachet', 10.00)">Add To Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-gallery">
+                    <span class="variant-tag meat">🍲 Mild + Meat</span>
+                    <img src="images/WhatsApp Image 2026-06-17 at 15.49.18.jpeg" alt="Mild with Cow Meat">
+                </div>
+                <div class="product-details">
+                    <span style="color: var(--light-green); font-weight: bold; text-transform: uppercase; font-size: 0.8rem;">Single Sachet Pack</span>
+                    <h3>Mild (With Cow Meat)</h3>
+                    <p>Rich, deeply aromatic ginger and garlic base with tender savory cow meat flavor profiles without the intense pepper burn.</p>
+                    <div class="price">GH₵ 15.00</div>
+                    <button class="btn" onclick="addToCart('Mild (With Cow Meat) Sachet', 15.00)">Add To Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-gallery">
+                    <span class="variant-tag">🍃 Mild</span>
+                    <img src="images/WhatsApp Image 2026-06-17 at 15.49.15.jpeg" alt="Mild No Meat">
+                </div>
+                <div class="product-details">
+                    <span style="color: var(--light-green); font-weight: bold; text-transform: uppercase; font-size: 0.8rem;">Single Sachet Pack</span>
+                    <h3>Mild (No Meat)</h3>
+                    <p>Smooth, delicious green bell pepper and aromatic spice reduction. Ideal flavor enhancer for family friendly dinners.</p>
+                    <div class="price">GH₵ 10.00</div>
+                    <button class="btn" onclick="addToCart('Mild (No Meat) Sachet', 10.00)">Add To Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="cart-panel" id="cart-panel">
+        <div class="cart-header">
+            <h2>Your Basket</h2>
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items-list">
+            <p style="color: #888; text-align: center; margin-top: 2rem;" id="empty-message">Your cart is currently empty.</p>
+        </div>
+        <div class="cart-total">
+            <span>Total:</span>
+            <span id="cart-total-price">GH₵ 0.00</span>
+        </div>
+        <button class="btn" style="width: 100%; margin-top: 1.5rem; background-color: var(--accent-gold); color: var(--dark-green);" onclick="checkoutAlert()">Proceed to Secure Checkout</button>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Adinkra Foods. All Natural Rights Reserved.</p>
+    </footer>
+
+    <script>
+ 
+        let cart = [];
+        
+        // Element Selectors
+        const cartPanel = document.getElementById('cart-panel');
+        const cartCountElement = document.getElementById('cart-count');
+        const cartItemsList = document.getElementById('cart-items-list');
+        const cartTotalPriceElement = document.getElementById('cart-total-price');
+        const emptyMessage = document.getElementById('empty-message');
+
+        // --- CONFIGURATION ---
+        const WHATSAPP_NUMBER = "233594780855"; // Replace with your number (include country code, no + or 00)
+
+        function toggleCart() {
+            cartPanel.classList.toggle('open');
+        }
+
+        function addToCart(productName, price) {
+            const existingItem = cart.find(item => item.name === productName);
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({ name: productName, price: price, quantity: 1 });
+            }
+            updateCartUI();
+            if(!cartPanel.classList.contains('open')) {
+                toggleCart();
+            }
+        }
+
+        function updateCartUI() {
+            const totalItems = cart.reduce((acc, item) => acc + item.quantity, 0);
+            cartCountElement.innerText = totalItems;
+            cartItemsList.innerHTML = "";
+
+            if (cart.length === 0) {
+                cartItemsList.appendChild(emptyMessage);
+                cartTotalPriceElement.innerText = "GH₵ 0.00";
+                return;
+            }
+
+            let computedTotal = 0;
+            cart.forEach(item => {
+                const itemCost = item.price * item.quantity;
+                computedTotal += itemCost;
+                const itemRow = document.createElement('div');
+                itemRow.classList.add('cart-item');
+                itemRow.innerHTML = `
+                    <div>
+                        <strong>${item.name}</strong><br>
+                        <small style="color:#666;">GH₵ ${item.price.toFixed(2)} x ${item.quantity}</small>
+                    </div>
+                    <span style="font-weight:bold; color: var(--primary-green);">GH₵ ${itemCost.toFixed(2)}</span>
+                `;
+                cartItemsList.appendChild(itemRow);
+            });
+            cartTotalPriceElement.innerText = `GH₵ ${computedTotal.toFixed(2)}`;
+        }
+
+       
+        function checkoutAlert() {
+            if(cart.length === 0) {
+                alert("Your cart is empty!");
+                return;
+            }
+
+            // 1. Build the message string
+            let message = `*New Order from Adinkra Green Sauce*%0A`;
+            message += `--------------------------%0A`;
+            
+            cart.forEach(item => {
+                message += `• ${item.name} (x${item.quantity}) - GH₵ ${(item.price * item.quantity).toFixed(2)}%0A`;
+            });
+
+            const total = document.getElementById('cart-total-price').innerText;
+            message += `--------------------------%0A`;
+            message += `*Total: ${total}*%0A%0A`;
+            message += `I would like to complete my order. Please provide payment details.`;
+
+            // 2. Create the WhatsApp URL
+            const whatsappUrl = `https://wa.me/${0594780855}?text=${message}`;
+
+            // 3. Open WhatsApp
+            window.open(whatsappUrl, '_blank').focus();
+
+            // 4. Optional: Clear cart after redirect
+            cart = [];
+            updateCartUI();
+            toggleCart();
+        }
+    </script>
+</body>
+</html>
